@@ -30,14 +30,6 @@ jobs:
           path: profile/stats.svg
           token: ${{ secrets.PAT_1 || secrets.GITHUB_TOKEN }}
 
-      - name: Linguagens
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=davigledson&layout=donut&theme=tokyonight&langs_count=8&hide=html,css,blade&exclude_repo=att_produto_matricial&border_radius=12&size_weight=0.4&count_weight=0.6
-          path: profile/top-langs.svg
-          token: ${{ secrets.PAT_1 || secrets.GITHUB_TOKEN }}
-
       - name: Commit dos cards
         run: |
           git config user.name "github-actions[bot]"

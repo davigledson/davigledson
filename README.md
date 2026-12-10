@@ -11,8 +11,8 @@
 <div align="center">
 
 <img height="260" src="./profile/stats.svg" alt="Estatísticas do GitHub"/>
-&nbsp;
-<img height="220" src="./profile/top-langs.svg" alt="Linguagens mais usadas"/>
+
+**No dia a dia:** Java/Spring · Rust/Axum · Ruby on Rails · TypeScript/React · PostgreSQL · Redis · Docker
 
 </div>
 
@@ -25,7 +25,7 @@
 
 ### Back-end
 <div align="left">
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,ruby,rails,python,django,fastapi&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,spring,rust,php,laravel,ruby,rails,nodejs,express,python,fastapi&theme=dark" />
 </div>
 
 ### Database & Cache
