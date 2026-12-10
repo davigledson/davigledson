@@ -10,9 +10,9 @@
 
 <div align="center">
 
-<img height="260" src="https://github-readme-stats-eta-seven-77.vercel.app/api?username=davigledson&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&rank_icon=github&border_radius=12"/>
+<img height="260" src="./profile/stats.svg" alt="Estatísticas do GitHub"/>
 &nbsp;
-<img height="220" src="https://github-readme-stats-eta-seven-77.vercel.app/api/top-langs/?username=davigledson&layout=donut&theme=tokyonight&langs_count=5&hide=html,css&border_radius=12&size_weight=0.5&count_weight=0.5"/>
+<img height="220" src="./profile/top-langs.svg" alt="Linguagens mais usadas"/>
 
 </div>
 
