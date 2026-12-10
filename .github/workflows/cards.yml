@@ -34,7 +34,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=davigledson&layout=donut&theme=tokyonight&langs_count=8&exclude_repo=att_produto_matricial,opengl_algorithms,ifshow,app_gestao_assinaturas,app_elab_orcamentos,todolist_soulslike,portfolio_django,VueJS,lwoctare_app&hide=html,css,blade&border_radius=12
+          options: username=davigledson&layout=donut&theme=tokyonight&langs_count=8&exclude_repo=att_produto_matricial,opengl_algorithms,ifshow,app_gestao_assinaturas,app_elab_orcamentos,todolist_soulslike,portfolio_django,VueJS,lwoctare_app&hide=html,css,blade,c&border_radius=12
           path: profile/top-langs.svg
           token: ${{ secrets.PAT_1 || secrets.GITHUB_TOKEN }}
 

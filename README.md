@@ -14,8 +14,6 @@
 &nbsp;
 <img height="220" src="./profile/top-langs.svg" alt="Linguagens mais usadas"/>
 
-**No dia a dia:** Java/Spring · Rust/Axum · Ruby on Rails · TypeScript/React · PostgreSQL · Redis · Docker
-
 </div>
 
 ## Tech Stack
