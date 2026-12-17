@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Davi Gledson&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 191, Total Commits  : 5327, Total PRs: 508, Total Issues: 40, Contributed to (last year): 29</desc>
+        <desc id="descId">Total Stars Earned: 191, Total Commits  : 5332, Total PRs: 510, Total Issues: 40, Contributed to (last year): 29</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 42.17369427596265;
+        stroke-dashoffset: 42.168582225359366;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >508</text>
+      >510</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
